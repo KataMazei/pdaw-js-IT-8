@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #2b2d42;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 340px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+    text-align: left;
+    color: #222;
+}
+
+.subtitle {
+    margin: 6px 0 20px;
+    font-size: 11px;
+    color: #777;
+    text-align: left;
+}
+
+.label {
+    margin: 0 0 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #222;
+}
+
+.counter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.counter button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #06d6a0;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.counter button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+#count {
+    min-width: 30px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+}
+
+.price {
+    margin: 12px 0 0;
+    font-size: 11px;
+    color: #777;
+}
+
+.total {
+    margin: 4px 0 14px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Сообщения скрыты, JS покажет их позже */
+.badge {
+    display: none;
+    margin: 0 0 8px;
+    padding: 6px;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+.discount {
+    background: #d8f5e8;
+    color: #1b7a4b;
+    border: 1px solid #a8e6c6;
+}
+
+.limit {
+    background: #fdeccf;
+    color: #8a5a00;
+    border: 1px solid #f7d89c;
+}
+
+#reset {
+    width: 100%;
+    margin-top: 6px;
+    padding: 8px;
+    background: #fff;
+    border: 2px solid #222;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#reset:hover {
+    background: #f1f1f1;
+}
